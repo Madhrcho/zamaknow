@@ -1,0 +1,178 @@
+import React from "react";
+
+// Single-file React component (Tailwind CSS required in the host project)
+// Usage: Drop this component into a React + Tailwind project and render <ZamaSite />
+// This file is now updated in English with casual tone, fun words like 'wtf' included.
+
+export default function ZamaSite() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-900 antialiased">
+      <header className="bg-white shadow">
+        <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+          <div className="flex items-center gap-4">
+            <div className="w-10 h-10 bg-gradient-to-br from-indigo-500 to-pink-500 rounded-lg flex items-center justify-center text-white font-bold">Z</div>
+            <div>
+              <h1 className="text-lg font-semibold">WHAT THE FUCK IS ZAMA</h1>
+              <p className="text-sm text-gray-500">Open-source platform combining privacy + AI, in a cool WTF way 😎🔒🤖</p>
+            </div>
+          </div>
+          <nav className="hidden md:flex gap-4 text-sm">
+            <a href="#overview" className="hover:underline">Overview</a>
+            <a href="#protocol" className="hover:underline">Protocol</a>
+            <a href="#tech" className="hover:underline">Tech</a>
+            <a href="#tools" className="hover:underline">Tools</a>
+            <a href="#community" className="hover:underline">Community</a>
+            <a href="#resources" className="hover:underline">Resources</a>
+          </nav>
+        </div>
+      </header>
+
+      <main className="max-w-6xl mx-auto px-6 py-12">
+        <section id="overview" className="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 className="text-3xl font-extrabold mb-4">WTF is Zama?</h2>
+            <p className="text-lg text-gray-700 mb-4">
+              Zama is an <strong>open-source platform</strong> that uses <strong>homomorphic encryption (FHE)</strong> — fancy tech that lets you crunch data without actually seeing it.
+            </p>
+            <p className="text-lg text-gray-700 mb-4">
+              In other words: your data stays <strong>locked & private</strong>, but apps and AI can still do their thing 🔒🤖
+            </p>
+            <p className="text-lg text-gray-700">
+              Basically — Zama brings <strong>Privacy + AI</strong> together like a boss.
+            </p>
+          </div>
+          <div className="bg-white rounded-xl shadow p-6">
+            <h3 className="font-semibold mb-2">Quick facts</h3>
+            <dl className="grid grid-cols-2 gap-3 text-sm text-gray-600">
+              <div>
+                <dt className="font-medium">Website</dt>
+                <dd><a href="https://zama.ai/" className="text-indigo-600 hover:underline">zama.ai</a></dd>
+              </div>
+              <div>
+                <dt className="font-medium">Blog</dt>
+                <dd><a href="https://zama.ai/blog" className="text-indigo-600 hover:underline">zama.ai/blog</a></dd>
+              </div>
+              <div>
+                <dt className="font-medium">X (Twitter)</dt>
+                <dd><a href="https://x.com/zama_fhe" className="text-indigo-600 hover:underline">@zama_fhe</a></dd>
+              </div>
+              <div>
+                <dt className="font-medium">GitHub</dt>
+                <dd><a href="https://github.com/zama-ai" className="text-indigo-600 hover:underline">github.com/zama-ai</a></dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section id="protocol" className="mt-12">
+          <h2 className="text-2xl font-bold mb-4">Zama Confidential Blockchain (No BS Explanation)</h2>
+          <p className="text-gray-700 mb-3">
+            Imagine a blockchain where every transaction and smart contract stays <strong>fully encrypted</strong>. Developers write code like normal Ethereum stuff, but the FHE layer does all the magic behind the scenes.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-4 mt-6">
+            <Card title="Why Care?" desc="Privacy matters: nobody can snoop on your transactions or data. Great for finance, health, AI apps." />
+            <Card title="What’s Achieved?" desc="Confidentiality + verifiability: network checks rules without exposing your data." />
+            <Card title="How it Works" desc="Encrypted inputs get processed, encrypted outputs returned. Keys & proofs ensure correctness." />
+          </div>
+
+          <div className="mt-6 bg-white p-4 rounded-lg shadow-sm">
+            <h3 className="font-semibold">Docs & papers</h3>
+            <ul className="mt-2 text-sm text-gray-600 space-y-2">
+              <li><a href="https://docs.zama.ai/protocol" className="text-indigo-600 hover:underline">Developer Docs (protocol)</a></li>
+              <li><a href="https://docs.zama.ai/protocol/zama-protocol-litepaper" className="text-indigo-600 hover:underline">Litepaper</a></li>
+              <li><a href="https://github.com/zama-ai/fhevm/blob/main/fhevm-whitepaper.pdf" className="text-indigo-600 hover:underline">FHEVM Whitepaper (PDF)</a></li>
+              <li><a href="https://dune.com/zama_fhe/protocol-overview" className="text-indigo-600 hover:underline">Dune Dashboard (analytics)</a></li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="tech" className="mt-12">
+          <h2 className="text-2xl font-bold mb-4">Tech Stuff (Simplified)</h2>
+          <div className="space-y-4 text-gray-700">
+            <p><strong>FHE:</strong> Crunch data without seeing it. Data stays encrypted, calculations happen on the fly.</p>
+            <p><strong>FHEVM:</strong> Ethereum-like playground where smart contracts handle encrypted data like a boss.</p>
+            <p><strong>Concrete:</strong> Zama’s open-source FHE library, your toolkit for encrypted ops.</p>
+            <p><strong>Gas & performance:</strong> FHE is heavy; protocol optimizes it with batching & fancy routines.</p>
+          </div>
+        </section>
+
+        <section id="tools" className="mt-12">
+          <h2 className="text-2xl font-bold mb-4">Tools & GitHub</h2>
+          <p className="text-gray-700 mb-3">Check out open-source goodies and dev tools from Zama:</p>
+          <div className="grid md:grid-cols-2 gap-4">
+            <ResourceCard title="GitHub" desc="Code & libraries" link="https://github.com/zama-ai" />
+            <ResourceCard title="Concrete (FHE lib)" desc="Core encryption primitives" link="https://github.com/zama-ai" />
+            <ResourceCard title="Testnet Explorer" desc="Peek at blocks & txs" link="https://explorer.testnet.zama.cloud/" />
+            <ResourceCard title="Status" desc="Check network health" link="https://status.zama.ai/" />
+          </div>
+        </section>
+
+        <section id="community" className="mt-12">
+          <h2 className="text-2xl font-bold mb-4">Community</h2>
+          <p className="text-gray-700 mb-3">Where devs & nerds hang out:</p>
+          <ul className="text-gray-700 space-y-2">
+            <li>💬 Forum: <a href="https://community.zama.ai/" className="text-indigo-600 hover:underline">community.zama.ai</a></li>
+            <li>🔗 Channels: <a href="https://zama.ai/community" className="text-indigo-600 hover:underline">zama.ai/community</a></li>
+            <li>🐦 X: <a href="https://x.com/zama_fhe" className="text-indigo-600 hover:underline">@zama_fhe</a></li>
+          </ul>
+        </section>
+
+        <section id="resources" className="mt-12">
+          <h2 className="text-2xl font-bold mb-4">Important links</h2>
+          <div className="grid md:grid-cols-2 gap-4">
+            <LinkCard title="Official Website" url="https://zama.ai/" />
+            <LinkCard title="Blog" url="https://zama.ai/blog" />
+            <LinkCard title="Developer Docs" url="https://docs.zama.ai/protocol" />
+            <LinkCard title="Litepaper" url="https://docs.zama.ai/protocol/zama-protocol-litepaper" />
+            <LinkCard title="Whitepaper" url="https://github.com/zama-ai/fhevm/blob/main/fhevm-whitepaper.pdf" />
+            <LinkCard title="Dune Dashboard" url="https://dune.com/zama_fhe/protocol-overview" />
+            <LinkCard title="Testnet Explorer" url="https://explorer.testnet.zama.cloud/" />
+            <LinkCard title="Status" url="https://status.zama.ai/" />
+          </div>
+        </section>
+
+        <section className="mt-12 bg-white p-6 rounded-xl shadow">
+          <h2 className="text-xl font-bold">Next steps</h2>
+          <p className="text-gray-700 mt-2">If you want, I can convert this into a static HTML/CSS/JS bundle, or even a multi-page site ready for Vercel/Netlify deploy. Totally WTF-level easy 😎</p>
+        </section>
+
+      </main>
+
+      <footer className="bg-white border-t mt-12">
+        <div className="max-w-6xl mx-auto px-6 py-6 text-sm text-gray-600 flex flex-col md:flex-row justify-between items-center">
+          <div>© {new Date().getFullYear()} Zama — Simplified. Created for you.</div>
+          <div className="mt-3 md:mt-0">Made with care • Wanna tweak stuff? Hit me up.</div>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+function Card({ title, desc }) {
+  return (
+    <div className="bg-white p-4 rounded-lg shadow-sm">
+      <h4 className="font-semibold">{title}</h4>
+      <p className="text-sm text-gray-600 mt-2">{desc}</p>
+    </div>
+  );
+}
+
+function ResourceCard({ title, desc, link }) {
+  return (
+    <div className="bg-gradient-to-r from-white to-gray-50 p-4 rounded-lg border">
+      <h4 className="font-semibold">{title}</h4>
+      <p className="text-sm text-gray-600 mt-1">{desc}</p>
+      <a href={link} className="mt-3 inline-block text-indigo-600 text-sm hover:underline">Open</a>
+    </div>
+  );
+}
+
+function LinkCard({ title, url }) {
+  return (
+    <div className="bg-white p-4 rounded-lg border shadow-sm">
+      <h4 className="font-medium">{title}</h4>
+      <a href={url} className="text-sm text-indigo-600 hover:underline mt-2 block">{url}</a>
+    </div>
+  );
+}
